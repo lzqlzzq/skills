@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reportage Writing"
+  short_description: "Turn source material into report prose"
+  default_prompt: "Use $reportage-writing to turn these notes into a source-led report draft."
